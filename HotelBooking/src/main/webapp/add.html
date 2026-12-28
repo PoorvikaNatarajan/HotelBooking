@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hotel Booking with jdbc</title>
+</head>
+<body>
+
+<h2>Hotel Booking Registration</h2>
+
+<form action="add.jsp" method="post">
+
+    Guest Name:
+    <input type="text" name="guestName" required>
+    <br><br>
+
+    Room Type:
+    <select name="roomType">
+        <option>Single Room</option>
+        <option>Double Room</option>
+        <option>Deluxe Room</option>
+        <option>Suite Room</option>
+    </select>
+    <br><br>
+
+    Number of Nights:
+    <input type="number" name="nights" min="1" required>
+    <br><br>
+
+    Rate per Night:
+    <input type="number" name="rate"
+           min="1" step="0.01" required>
+    <br><br>
+
+    <input type="submit" value="Save Booking">
+
+</form>
+
+</body>
+</html>
